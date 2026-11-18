@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+01_classification/
+02_extraction/
+03_sckmer/
+04_denoise/
+05_counts/
+06_report/
+logs/
+pipeline_status.tsv
+resolved_config.tsv
+run_info.tsv

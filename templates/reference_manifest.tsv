@@ -1,0 +1,2 @@
+taxid	target_fasta	competitor_fasta
+210	/path/to/target_genome.fasta	/path/to/near_neighbor_1.fasta;/path/to/near_neighbor_2.fasta

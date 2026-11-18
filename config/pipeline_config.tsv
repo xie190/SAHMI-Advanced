@@ -1,0 +1,30 @@
+key	value
+sample	sample1
+fq1	/path/to/sample1_R1.fastq
+fq2	/path/to/sample1_R2.fastq
+paired	TRUE
+out_dir	/path/to/output
+kraken	/path/to/kraken2
+database	/path/to/kraken_database
+threads	24
+cb_len	16
+umi_len	10
+host_taxid	9606
+min_frac	0.5
+kmer_len	35
+ranks	G,S
+seed	20261005
+max_reads_per_taxon	0
+write_kmer_evidence	TRUE
+sckmer_manifest	/path/to/sckmer_manifest.tsv
+kraken_manifest	/path/to/kraken_manifest.tsv
+kmer_evidence_manifest	
+reference_manifest	
+background	/path/to/Table S4.xlsx
+barcode_metadata	
+training_labels	
+min_specific_kmers	3
+barcode_whitelist	
+ambient_barcodes	
+correct_barcodes	TRUE
+correct_umis	TRUE

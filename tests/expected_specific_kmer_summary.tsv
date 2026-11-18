@@ -1,0 +1,2 @@
+sample	taxid	observed_unique_kmers	target_supported_kmers	competitor_supported_kmers	specific_kmers	specific_fraction	specific_supporting_reads	specific_supporting_barcodes	comparator_available
+S1	1	2	2	1	1	0.5	2	2	True

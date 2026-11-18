@@ -1,0 +1,4 @@
+read_id	barcode	umi	taxid	mate	pair_status	kmer_seq
+r1	bc1	u1	1	R1	both_mates	AAA
+r1	bc1	u1	1	R2	both_mates	CCC
+r2	bc2	u2	1	R1	single_mate	AAA

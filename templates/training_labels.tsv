@@ -1,0 +1,3 @@
+sample	taxid	label
+positive_sample	210	1
+negative_control	210	0
