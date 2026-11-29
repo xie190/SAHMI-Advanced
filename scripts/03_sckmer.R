@@ -9,7 +9,7 @@ umi_len <- num_arg(args, "umi_len", 10, 0, 100, TRUE)
 kmer_len <- num_arg(args, "kmer_len", 35, 1, 1000, TRUE)
 min_frac <- num_arg(args, "min_frac", 0.5, 0, 1)
 max_reads_per_taxon <- num_arg(args, "max_reads_per_taxon", 0, 0, 1e9, TRUE)
-seed <- num_arg(args, "seed", 20261005, 1, .Machine$integer.max, TRUE)
+seed <- num_arg(args, "seed", 826837, 1, .Machine$integer.max, TRUE)
 write_kmer_evidence <- bool_arg(args, "write_kmer_evidence", TRUE)
 host_taxid <- if (is.null(args$host_taxid)) "9606" else as.character(args$host_taxid)
 ranks <- strsplit(if (is.null(args$ranks)) "G,S" else as.character(args$ranks), ",", fixed = TRUE)[[1]]

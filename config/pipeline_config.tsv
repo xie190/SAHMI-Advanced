@@ -13,7 +13,7 @@ host_taxid	9606
 min_frac	0.5
 kmer_len	35
 ranks	G,S
-seed	20261005
+seed	826837
 max_reads_per_taxon	0
 write_kmer_evidence	TRUE
 sckmer_manifest	/path/to/sckmer_manifest.tsv

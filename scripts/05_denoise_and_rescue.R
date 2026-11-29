@@ -5,7 +5,7 @@ args <- parse_cli(); require_args(args, c("sckmer_manifest", "kraken_manifest", 
 out_dir <- ensure_dir(args$out_dir)
 background_quantile <- num_arg(args, "background_quantile", 0.99, 0.5, 1)
 bootstrap_n <- num_arg(args, "bootstrap", 500, 0, 10000, TRUE)
-seed <- num_arg(args, "seed", 20261005, 1, .Machine$integer.max, TRUE)
+seed <- num_arg(args, "seed", 826837, 1, .Machine$integer.max, TRUE)
 min_rescue_samples <- num_arg(args, "min_rescue_samples", 2, 2, 100000, TRUE)
 min_rescue_barcodes <- num_arg(args, "min_rescue_barcodes", 3, 2, 100000, TRUE)
 min_specific_kmers <- num_arg(args, "min_specific_kmers", 3, 1, 100000, TRUE)
